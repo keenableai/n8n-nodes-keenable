@@ -27,9 +27,12 @@ function fakeCtx() {
 	};
 }
 
-test('objective hint is one short human line, not the LLM prompt', () => {
+const OBJECTIVE_DESCRIPTION =
+	'Strongly encouraged: always fill this in. Write 2-3 natural sentences, with no field labels and no line breaks, that cover: the facts, figures, dates or names a useful page would state (only ones you actually know; never guess); task context the query does not state (who, where, when, eligibility, date window); which kinds of sources count or must be excluded; what is already established from earlier steps; and what is still unknown. Do not paste the conversation. At most 1,000 characters.';
+
+test('objective description is the final wording, one line, with the length limit', () => {
 	const prop = objectiveProperty();
-	assert.ok(prop.description.length <= 120, prop.description);
+	assert.equal(prop.description, OBJECTIVE_DESCRIPTION);
 	assert.ok(!prop.description.includes('\n'));
 	assert.ok(prop.description.includes('1,000'));
 	assert.equal(prop.typeOptions?.rows, undefined);

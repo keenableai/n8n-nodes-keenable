@@ -25,7 +25,7 @@ Or via CLI in your n8n data folder: `npm install n8n-nodes-keenable`.
 
 ## Using it as an AI Agent tool
 
-The node is usable as a tool. When an AI Agent fills the **Objective** field, give it `{{ $fromAI('objective', "Optional. Use for multi-step or ambiguous searches; omit for simple lookups. In one to three plain sentences, say what the search is for, what the query leaves out (who, where, when, which sources count) and what earlier searches found. Don't restate the question or include personal or confidential details. At most 1,000 characters.", 'string') }}`. The objective is sent to Keenable with the query, so keep personal or confidential details out of it.
+The node is usable as a tool. When an AI Agent fills the **Objective** field, give it `{{ $fromAI('objective', "Strongly encouraged: always fill this in. Write 2-3 natural sentences, with no field labels and no line breaks, that cover: the facts, figures, dates or names a useful page would state (only ones you actually know; never guess); task context the query does not state (who, where, when, eligibility, date window); which kinds of sources count or must be excluded; what is already established from earlier steps; and what is still unknown. Do not paste the conversation. At most 1,000 characters.", 'string') }}`. The objective is sent to Keenable with the query, so keep personal or confidential details out of it.
 
 ## Credentials (optional)
 
