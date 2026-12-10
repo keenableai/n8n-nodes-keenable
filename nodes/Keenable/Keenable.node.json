@@ -3,6 +3,9 @@
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["AI", "Data & Storage"],
+	"subcategories": {
+		"AI": ["Tools", "Root Nodes"]
+	},
 	"resources": {
 		"credentialDocumentation": [
 			{

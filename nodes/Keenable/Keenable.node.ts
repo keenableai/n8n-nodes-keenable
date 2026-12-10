@@ -113,7 +113,7 @@ export class Keenable implements INodeType {
 						default: '',
 						placeholder: 'Find the 2026 pricing of the Pro plan; official pages only.',
 						description:
-							'Optional: what the search is for, to improve ranking (max 1,000 characters)',
+							"Strongly encouraged: always fill this in. Write 2-3 natural sentences, with no field labels and no line breaks, that cover: the facts, figures, dates or names a useful page would state (only ones you actually know; never guess); task context the query does not state (who, where, when, eligibility, date window); which kinds of sources count or must be excluded; what is already established from earlier steps; and what is still unknown. Do not paste the conversation. At most 1,000 characters.",
 					},
 					{
 						displayName: 'Published After',
