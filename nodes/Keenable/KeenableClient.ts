@@ -33,7 +33,7 @@ export interface KeenableConfig {
 export interface KeenableSearchResult {
 	title?: string;
 	url?: string;
-	description?: string;
+	snippet?: string;
 	published_at?: string;
 	acquired_at?: string;
 	[key: string]: unknown;
