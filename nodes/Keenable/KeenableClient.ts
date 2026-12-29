@@ -124,8 +124,11 @@ function isPrivateHost(rawHost: string): boolean {
 	const host = rawHost.toLowerCase();
 	if (host === 'localhost' || host === 'metadata.google.internal') return true;
 	if (isPrivateIpv4(host)) return true;
+	// URL keeps an IPv6 address in brackets; a hostname such as fdic.gov is not one.
+	if (!host.startsWith('[')) return false;
+	const ip = host.slice(1, -1);
 	// IPv6 loopback / link-local / unique-local.
-	return host === '::1' || host === '::' || host.startsWith('fe80') || host.startsWith('fc') || host.startsWith('fd');
+	return ip === '::1' || ip === '::' || ip.startsWith('fe80') || ip.startsWith('fc') || ip.startsWith('fd');
 }
 
 /**
